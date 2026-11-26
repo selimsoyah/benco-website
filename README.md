@@ -1,4 +1,4 @@
-# Constra - Free bootstrap construction template
+# Constra - bootstrap construction template
 
 Constra is a theme for professional builders, construction or even industrial production companies with a focus on presenting the team, current and recent projects. Responsive development of the layouts makes the theme look good on any modern device.
 
